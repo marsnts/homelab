@@ -23,8 +23,8 @@ I created them to showcase my knowledge and skills throughout my career. If you 
 
 ## Hardware
 
-- Old Laptop
-- 5 Port Network Switch
+- Old Laptop (currently dead; moved server to a VM on desktop computer)
+- 5 Port Network Switch (optional)
 - TP Link Router (to be bought soon)
 
 
@@ -41,5 +41,6 @@ I created them to showcase my knowledge and skills throughout my career. If you 
 ### [Setting Up Tailscale](Setting%20Up%20Tailscale.md)
 
 ### [Portfolio](Portfolio.md)
+
 ### [Additional Notes](Additional%20Notes.md)
 
