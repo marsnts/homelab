@@ -1,2 +1,2 @@
 ![SystemDiagram](Assets/SystemDiagram.png)
-some text
+Current System Diagram
